@@ -1,0 +1,8 @@
+{
+  "name": "Generative School",
+  "description": "Generative School: The First AI Super Teacher. A magical learning platform powered by Generative AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
